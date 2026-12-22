@@ -1,0 +1,1 @@
+Brand icons are from Simple Icons (https://simpleicons.org/), distributed under CC0 1.0. Brand names and trademarks belong to their respective owners. The SQL Server and Azure icons are from Devicon (https://devicon.dev/), distributed under the MIT License (https://github.com/devicons/devicon/blob/master/LICENSE). The sparkle symbol is a generic SVG created for this site.
